@@ -16,3 +16,11 @@
 	stock market 12.11%
 	----------
 	We answered YES in 85.45% of answered (55)
+
+
+**30.11.2015**
+
+	---------------test
+	70.91% correct (39/55)
+	---------------train
+	73.21% correct (41/56)
