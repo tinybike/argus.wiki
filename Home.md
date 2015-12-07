@@ -1,3 +1,24 @@
+**7.12.2015**
+
+	Out of 158 questions we understand 124 (78.48%)
+	Out of these 124 questions:
+	We didnt find any articles containing all searchwords in 21 (16.94%) cases
+	We didnt find any sentences containing all keywords in 44 (35.48%) cases
+	We were able to answer 124-21-44 = 59 (47.58%) questions
+	Recall = 0.338709677419
+	Precision = 0.71186440678
+	Turk answered YES in 54.24% of answered
+	----------
+	YES answered in 58.39% of turk answers
+	Topics:
+	sport 53.11%
+	politics 31.37%
+	stock market 12.11%
+	----------
+	We answered YES in 55.93% of answered (59)
+
+
+
 **3.12.2015**
 
 	Out of 158 questions we understand 124 (78.48%)
