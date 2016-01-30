@@ -1,6 +1,6 @@
 **30.1.2016**
 
-		Out of 1200 questions we understand 837 (69.75%)
+	Out of 1200 questions we understand 837 (69.75%)
 	Out of these 837 questions:
 	We didnt find any articles containing all searchwords in 91 (10.87%) cases
 	We didnt find any sentences containing all keywords in 242 (28.91%) cases
