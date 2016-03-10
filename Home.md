@@ -1,3 +1,17 @@
+**10.3.2016**
+
+	Out of 1020 questions we understand 628 (61.57%)
+	Out of these 628 questions:
+	We didnt find any articles containing all searchwords in 83 (13.22%) cases
+	We didnt find any sentences containing all keywords in 181 (28.82%) cases
+	We were able to answer 628-83-181 = 364 (57.96%) questions
+	Recall = 0.477707006369
+	Precision = 0.824175824176
+	f1 = 0.604838709677
+	Turk answered YES in 63.19% of answered
+	----------
+	We answered YES in 64.00% of answered (750)
+
 **3.3.2016**
 
 	Out of 1020 questions we understand 628 (61.57%)
