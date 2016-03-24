@@ -1,3 +1,10 @@
+**23.3.2016**
+
+	note:not yet connected to argus, results after training:
+	train 99% 
+	test 88.8%
+
+
 **10.3.2016**
 
 	Out of 1020 questions we understand 628 (61.57%)
