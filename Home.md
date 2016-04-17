@@ -1,3 +1,8 @@
+**14.4.2016**
+
+        Precision = 0.83
+        (we are debugging the regression)
+
 **7.4.2016**
 
 	Out of 1664 questions we understand 858 (51.56%)
