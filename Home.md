@@ -1,3 +1,21 @@
+**18.4.2016**
+
+Final dataset resplit, same model as before (no retraining):
+
+```
+Syphon Rate: Out of 296 questions we understand 159 (53.72%)
+Out of these 159 questions:
+  * We didnt find any articles containing all searchwords in 17 (10.69%) cases
+  * We didnt find any sentences containing all keywords in 67 (42.14%) cases
+Total Answer Rate: We were willing to answer 159-17-67 = 75 (47.17%) questions
+----------
+Recall = 0.408805031447
+Precision = 0.866666666667
+F1 = 0.555555555556
+----------
+Dataset balance (answered only) - golden YES in 82.67%, we output YES in 96.00%
+```
+
 **14.4.2016**
 
         Precision = 0.83
