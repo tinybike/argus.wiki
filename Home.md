@@ -1,6 +1,36 @@
+**19.4.2016**
+
+113898d - new major dataset version with questions extended with "negative-version pairs".  This is the new baseline for future neural model development.
+
+```
+Syphon Rate: Out of 303 questions we understand 164 (54.13%)
+Out of these 164 questions:
+  * We didnt find any articles containing all searchwords in 25 (15.24%) cases
+  * We didnt find any sentences containing all keywords in 59 (35.98%) cases
+Total Answer Rate: We were willing to answer 164-25-59 = 80 (48.78%) questions
+----------
+[val] Recall = 0.421
+[val] Precision = 0.863
+[val] F1 = 0.566
+----------
+Dataset balance (answered only) - golden YES in 63.75%, we output YES in 62.50%
+
+Syphon Rate: Out of 295 questions we understand 157 (53.22%)
+Out of these 157 questions:
+  * We didnt find any articles containing all searchwords in 22 (14.01%) cases
+  * We didnt find any sentences containing all keywords in 51 (32.48%) cases
+Total Answer Rate: We were willing to answer 157-22-51 = 84 (53.50%) questions
+----------
+[test] Recall = 0.433
+[test] Precision = 0.810
+[test] F1 = 0.564
+----------
+Dataset balance (answered only) - golden YES in 64.29%, we output YES in 61.90%
+```
+
 **18.4.2016**
 
-192a1d9 - final dataset resplit and dataset fixups (mainly some duplicate questions removed), retrained model
+192a1d9 - fresh dataset resplit and dataset fixups (mainly some duplicate questions removed), retrained model
 
 ```
 Syphon Rate: Out of 248 questions we understand 121 (48.79%)
