@@ -1,19 +1,31 @@
 **18.4.2016**
 
-Final dataset resplit, same model as before (no retraining):
+192a1d9 - final dataset resplit and dataset fixups (mainly some duplicate questions removed), retrained model
 
 ```
-Syphon Rate: Out of 296 questions we understand 159 (53.72%)
-Out of these 159 questions:
-  * We didnt find any articles containing all searchwords in 17 (10.69%) cases
-  * We didnt find any sentences containing all keywords in 67 (42.14%) cases
-Total Answer Rate: We were willing to answer 159-17-67 = 75 (47.17%) questions
+Syphon Rate: Out of 248 questions we understand 121 (48.79%)
+Out of these 121 questions:
+  * We didnt find any articles containing all searchwords in 15 (12.40%) cases
+  * We didnt find any sentences containing all keywords in 47 (38.84%) cases
+Total Answer Rate: We were willing to answer 121-15-47 = 59 (48.76%) questions
 ----------
-Recall = 0.408805031447
-Precision = 0.866666666667
-F1 = 0.555555555556
+[val] Recall = 0.421
+[val] Precision = 0.864
+[val] F1 = 0.567
 ----------
-Dataset balance (answered only) - golden YES in 82.67%, we output YES in 96.00%
+Dataset balance (answered only) - golden YES in 77.97%, we output YES in 84.75%
+
+Syphon Rate: Out of 247 questions we understand 123 (49.80%)
+Out of these 123 questions:
+  * We didnt find any articles containing all searchwords in 20 (16.26%) cases
+  * We didnt find any sentences containing all keywords in 43 (34.96%) cases
+Total Answer Rate: We were willing to answer 123-20-43 = 60 (48.78%) questions
+----------
+[test] Recall = 0.415
+[test] Precision = 0.850
+[test] F1 = 0.557
+----------
+Dataset balance (answered only) - golden YES in 78.33%, we output YES in 90.00%
 ```
 
 **14.4.2016**
