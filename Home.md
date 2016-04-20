@@ -1,3 +1,33 @@
+**20.4.2016**
+
+dd5c193 - widersyphon, higher recall
+
+```
+Syphon Rate: Out of 303 questions we understand 277 (91.42%)
+Out of these 277 questions:
+  * We didnt find any articles containing all searchwords in 21 (7.58%) cases
+  * We didnt find any sentences containing all keywords in 89 (32.13%) cases
+Total Answer Rate: We were willing to answer 277-21-89 = 167 (60.29%) questions
+----------
+[val] Recall = 0.520
+[val] Precision = 0.862
+[val] F1 = 0.649
+----------
+Dataset balance (answered only) - golden YES in 34.73%, we output YES in 36.53%
+
+Syphon Rate: Out of 295 questions we understand 276 (93.56%)
+Out of these 276 questions:
+  * We didnt find any articles containing all searchwords in 19 (6.88%) cases
+  * We didnt find any sentences containing all keywords in 99 (35.87%) cases
+Total Answer Rate: We were willing to answer 276-19-99 = 158 (57.25%) questions
+----------
+[test] Recall = 0.496
+[test] Precision = 0.867
+[test] F1 = 0.631
+----------
+Dataset balance (answered only) - golden YES in 41.14%, we output YES in 39.24%
+```
+
 **19.4.2016**
 
 113898d - new major dataset version with questions extended with "negative-version pairs".  This is the new baseline for future neural model development.
