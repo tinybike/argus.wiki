@@ -37,7 +37,7 @@ The search for source of sports results APIs makes it seem like a better approac
 No apparent open API available, scraping necessary?
 
 As found by Silvester
- > Structured Domains
+ ###  Structured Domains
 > ==================
 
 >  - NYSE, NASDAQ, LSE
