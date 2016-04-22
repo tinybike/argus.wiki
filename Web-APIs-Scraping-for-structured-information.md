@@ -59,4 +59,4 @@ As found by Silvester
          - cricet: available from multiple apis, eg. http://www.cricapi.com/
 
 # Infeasible options
-* Often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
+* The often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
