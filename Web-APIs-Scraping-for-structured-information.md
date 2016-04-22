@@ -21,6 +21,13 @@
 
 # Sports results:
 
+## stattleship.com
+API, free for now. 
+>>    NBA
+>>    NFL
+>>    NHL
+
+
 * Sent email to [http://www.optasports.com](http://www.optasports.com) which is an extensive sports data aggregator, waiting for reply. 
 
 * Another interesting option worth exploring is the "fantasy sports" business, they keep vast amounts of real data as well and might be more willing to openly provide it. [https://developer.yahoo.com/fantasysports/](https://developer.yahoo.com/fantasysports/) seems like a possible good option
