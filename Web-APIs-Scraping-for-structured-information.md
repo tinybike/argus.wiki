@@ -9,21 +9,13 @@
 > and more on the U.S. commodities market and exchange at CNNMoney."
 
 * We can already fetch min-max history points of a given stock from http://ichart.finance.yahoo.com/
-(script written by Milan). The particular market(s) this history comes from is unclear, should be further examined. It does work for composite markers of the individual exchanges. Will need translation between company names and official abbreviations stock.
+(script written by Milan). Which particular stock exchange(s) this history applies is unclear, should be further examined. It does work for composite markers of the individual exchanges. Will need translation between company names and official abbreviations stock.
 * http://finance.yahoo.com/ API should be able to provide data for any specified market (NASDAQ, LSE...), however, original URL provided in the [guide](https://greenido.wordpress.com/2009/12/22/yahoo-finance-hidden-api/) simply says the information has been moved to a different page, and the different page seems deaf to requests. Requires further research.
 * Google finance API is [https://developers.google.com/finance/](officially no longer available). Needs investigation on possibilities of scraping or other options but is not very likely to be fruitful.
-* Promising API for trade commodity value (gold, oil, copper) is [https://www.quandl.com/blog/api-for-commodity-data](https://www.quandl.com/)
+* Promising API for trade commodity value (gold, oil, copper) is [https://www.quandl.com/blog/api-for-commodity-data](https://www.quandl.com/). [Example.](https://www.quandl.com/api/v3/datasets/WORLDBANK/WLD_TEA_MOMBASA)
+* quandl.com might seemingly be feasible for fetching [stocm market data](https://www.quandl.com/blog/api-for-global-stock-data) as well. It seems almost too good to be true. Might be worth migrating the min-max script to if it proves reliable (or maybe to be used as cross reference). If the rest of finance.yahoo.com doesn't prove feasible, it might be a full replacement for that (fetching information for NASDAQ, LSE etc individually). 
  
-* soccer
-* tennis
-* cricket
-* basketball
-* baseball
-* football
-* golf
-* boxing
-* nascar
-* horse racing
+* soccer, tennis, cricket, basketball, baseball, football, golf, boxing, nascar, horse racing - all uncertain, see below.
 
 # Sports results:
 
