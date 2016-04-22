@@ -17,7 +17,7 @@
 
 * Promising API for trade commodity value (gold, oil, copper) is [https://www.quandl.com/blog/api-for-commodity-data](https://www.quandl.com/). [Example.](https://www.quandl.com/api/v3/datasets/WORLDBANK/WLD_TEA_MOMBASA)
 
-* quandl.com might seemingly be feasible for fetching [stocm market data](https://www.quandl.com/blog/api-for-global-stock-data) as well. It seems almost too good to be true. Might be worth migrating the min-max script to if it proves reliable (or maybe to be used as cross reference). If the rest of finance.yahoo.com doesn't prove feasible, it might be a full replacement for that (fetching information for NASDAQ, LSE etc individually). 
+* quandl.com might seemingly be feasible for fetching [stock market data](https://www.quandl.com/blog/api-for-global-stock-data) as well. It seems almost too good to be true. Might be worth migrating the min-max script to if it proves reliable (or maybe to be used as cross reference). If the rest of finance.yahoo.com doesn't prove feasible, it might be a full replacement for that (fetching information for NASDAQ, LSE etc individually). 
  
 * soccer, tennis, cricket, basketball, baseball, football, golf, boxing, nascar, horse racing - all uncertain, see below.
 
