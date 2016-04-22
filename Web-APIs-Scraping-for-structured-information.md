@@ -30,7 +30,7 @@
 ## Finance info
 
 * We can already fetch min-max history points of a given stock from http://ichart.finance.yahoo.com/
-(script written by Milan). Which particular stock exchange(s) this history applies is unclear, should be further examined. It does work for composite markers of the individual exchanges. Will need translation between company names and official abbreviations stock.
+(script written by Milan). Which particular stock exchange(s) this history applies to is unclear, should be further examined. It does work for composite markers of the individual exchanges. Will need translation between company names and official abbreviations stock.
 
 * http://finance.yahoo.com/ API should be able to provide data for any specified market (NASDAQ, LSE...), however, original URL provided in the [guide](https://greenido.wordpress.com/2009/12/22/yahoo-finance-hidden-api/) simply says the information has been moved to a different page, and the different page seems deaf to requests. Requires further research.
 
