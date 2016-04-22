@@ -37,8 +37,6 @@ The search for source of sports results APIs makes it seem like a better approac
 No apparent open API available, scraping necessary?
 
 As found by Silvester
- ###  Structured Domains
-> ==================
 
 >  - NYSE, NASDAQ, LSE
 >          - ex.: Will google shares go over 750$ in 2015?
