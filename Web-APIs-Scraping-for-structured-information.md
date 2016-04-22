@@ -57,3 +57,6 @@ As found by Silvester
           - NFL, NHL, NBA, MLB, NASCAR, golf, soccer, horse racing, tennis, boxing and more can be scraped from http://www.nbcsports.com/
          - ex.: Will Chelsea defeat Manchester United on Feb 7 2016?
          - cricet: available from multiple apis, eg. http://www.cricapi.com/
+
+# Infeasible options
+* Often recommended ESPN API [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
