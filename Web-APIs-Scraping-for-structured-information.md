@@ -8,6 +8,16 @@
 > Get the latest commodity trading prices for oil, gold, silver, copper
 > and more on the U.S. commodities market and exchange at CNNMoney."
 
+soccer
+tennis
+cricket
+basketball
+baseball
+football
+golf
+boxing
+nascar
+horse racing
 
 # Sports results:
 
