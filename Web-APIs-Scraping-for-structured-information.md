@@ -1,3 +1,14 @@
+The initial goal
+
+> "yeah i think so.  The markets we'd want are anything on the NYSE,
+> anything on NASDAQ, LSE, something like
+> http://money.cnn.com/data/commodities/, or "pretty much anything on
+> google finance."  As well as soccer, tennis, cricket, basketball,
+> baseball, football, golf, boxing, nascar, horse racing results.
+> Get the latest commodity trading prices for oil, gold, silver, copper
+> and more on the U.S. commodities market and exchange at CNNMoney."
+
+
 # Sports results:
 
 * Sent email to [http://www.optasports.com](http://www.optasports.com) which is an extensive sports data aggregator, waiting for reply. 
