@@ -8,6 +8,27 @@
 > Get the latest commodity trading prices for oil, gold, silver, copper
 > and more on the U.S. commodities market and exchange at CNNMoney."
 
+# As found by Silvester
+
+>  - NYSE, NASDAQ, LSE
+>          - ex.: Will google shares go over 750$ in 2015?
+>          - finance.yahoo.com API: info at http://www.jarloo.com/yahoo_finance/
+>                  - free
+>                  - supports live prices, peaks, means, % change and more
+>          - note: will be necessary to link companies with their stock symbols
+>  - oil, gold, silver, copper
+>          - ex.: Will price of gold decrease between Jan 1st and Jan 31st 2016?
+>          - finance.yahoo.com
+
+>  - sports
+>          - multiple options listed here: http://riccomini.name/posts/game-time-baby/2012-09-29-streaming-live-sports-schedule-scores-stats-api/
+>           - NFL, NHL, NBA, MLB, NASCAR, golf, soccer, horse racing, tennis, boxing and more can be scraped from http://www.nbcsports.com/
+>          - ex.: Will Chelsea defeat Manchester United on Feb 7 2016?
+>          - cricet: available from multiple apis, eg. http://www.cricapi.com/
+
+
+## Finance info
+
 * We can already fetch min-max history points of a given stock from http://ichart.finance.yahoo.com/
 (script written by Milan). Which particular stock exchange(s) this history applies is unclear, should be further examined. It does work for composite markers of the individual exchanges. Will need translation between company names and official abbreviations stock.
 
@@ -19,9 +40,13 @@
 
 * quandl.com might seemingly be feasible for fetching [stock market data](https://www.quandl.com/blog/api-for-global-stock-data) as well. It seems almost too good to be true. Might be worth migrating the min-max script to if it proves reliable (or maybe to be used as cross reference). If the rest of finance.yahoo.com doesn't prove feasible, it might be a full replacement for that (fetching information for NASDAQ, LSE etc individually). 
  
+
+
+## Sports results:
+
 * soccer, tennis, cricket, basketball, baseball, football, golf, boxing, nascar, horse racing - all uncertain, see below.
 
-# Sports results:
+Very few sources seem to have a broad scope, use of API or scraping might be necessary on per-sport basis. Considering how frequently do both APIs and layouts undergo changes, it might be infeasible to attempt maintaining information about so many at once.
 
 * [https://www.stattleship.com/](https://www.stattleship.com/)
 API, free for now. 
@@ -40,25 +65,7 @@ The search for source of sports results APIs makes it seem like a better approac
 [http://www.oddsportal.com](http://www.oddsportal.com)
 No apparent open API available, scraping necessary?
 
-As found by Silvester
-
->  - NYSE, NASDAQ, LSE
->          - ex.: Will google shares go over 750$ in 2015?
->          - finance.yahoo.com API: info at http://www.jarloo.com/yahoo_finance/
->                  - free
->                  - supports live prices, peaks, means, % change and more
->          - note: will be necessary to link companies with their stock symbols
->  - oil, gold, silver, copper
->          - ex.: Will price of gold decrease between Jan 1st and Jan 31st 2016?
->          - finance.yahoo.com
-
->  - sports
->          - multiple options listed here: http://riccomini.name/posts/game-time-baby/2012-09-29-streaming-live-sports-schedule-scores-stats-api/
->           - NFL, NHL, NBA, MLB, NASCAR, golf, soccer, horse racing, tennis, boxing and more can be scraped from http://www.nbcsports.com/
->          - ex.: Will Chelsea defeat Manchester United on Feb 7 2016?
->          - cricet: available from multiple apis, eg. http://www.cricapi.com/
-
-# Infeasible options
+### Infeasible options
 * The often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
 * State of [Yahoo fantasy sports API](https://developer.yahoo.com/fantasysports/) is highly questionable. Still available but seemingly unsupported for years.
 * Probably the [most recent thread](https://news.ycombinator.com/item?id=1791588) on the topic I ran into. It paints a very unpleasant picture when it comes to the possibilities of data gathering - the APIs are all excessively expensive and scraping is purposefully hampered by mixing in false data.
