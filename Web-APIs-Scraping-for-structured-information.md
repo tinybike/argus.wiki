@@ -61,3 +61,4 @@ As found by Silvester
 # Infeasible options
 * The often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
 * State of [Yahoo fantasy sports API](https://developer.yahoo.com/fantasysports/) is highly questionable. Still available but seemingly unsupported for years.
+* Probably the [most recent thread](https://news.ycombinator.com/item?id=1791588) on the topic I ran into. It paints a very unpleasant picture when it comes to the possibilities of data gathering - the APIs are all excessively expensive and scraping is purposefully hampered by mixing in false data?
