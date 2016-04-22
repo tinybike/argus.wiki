@@ -54,6 +54,7 @@ API, free for now.
 >>    NFL
 >>    NHL
 
+* [Aggregate of sports related APIs ](https://market.mashape.com/explore?query=sports&page=1) which might be worth looking into further.
 
 * Sent email to [http://www.optasports.com](http://www.optasports.com) which is an extensive sports data aggregator, waiting for reply. 
 
@@ -61,9 +62,9 @@ API, free for now.
 
 The search for source of sports results APIs makes it seem like a better approach than sports news APIs might be to gain info from betting brokers who hold vast and varied records of results from various sports.
 
-* Example of a very attractive information source:
+* An attractive information source:
 [http://www.oddsportal.com](http://www.oddsportal.com)
-No apparent open API available, scraping necessary?
+Vast amounts of information but no apparent open API available, scraping necessary?
 
 ### Infeasible options
 * The often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
