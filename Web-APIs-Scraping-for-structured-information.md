@@ -1,4 +1,4 @@
-The initial goal
+# The initial goal
 
 > "yeah i think so.  The markets we'd want are anything on the NYSE,
 > anything on NASDAQ, LSE, something like
