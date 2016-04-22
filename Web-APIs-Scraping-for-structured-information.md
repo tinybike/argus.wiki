@@ -21,7 +21,7 @@
 
 # Sports results:
 
-## stattleship.com
+[https://www.stattleship.com/](https://www.stattleship.com/)
 API, free for now. 
 >>    NBA
 >>    NFL
