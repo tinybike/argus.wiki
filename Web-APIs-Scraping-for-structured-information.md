@@ -34,7 +34,7 @@
 
 * http://finance.yahoo.com/ API should be able to provide data for any specified market (NASDAQ, LSE...), however, original URL provided in the [guide](https://greenido.wordpress.com/2009/12/22/yahoo-finance-hidden-api/) simply says the information has been moved to a different page, and the different page seems deaf to requests. Requires further research.
 
-* Google finance API is [https://developers.google.com/finance/](officially no longer available). Needs investigation on possibilities of scraping or other options but is not very likely to be fruitful.
+* Google finance API is [officially no longer available](https://developers.google.com/finance/). Needs investigation on possibilities of scraping or other options but is not very likely to be fruitful.
 
 * Promising API for trade commodity value (gold, oil, copper) is [https://www.quandl.com/blog/api-for-commodity-data](https://www.quandl.com/). [Example.](https://www.quandl.com/api/v3/datasets/WORLDBANK/WLD_TEA_MOMBASA)
 
