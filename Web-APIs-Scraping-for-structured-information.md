@@ -29,6 +29,7 @@
 ## Cryptocurrencies
 
 * LOT of Augur questions are this, and it seems like it should be very easy to do. [https://bitcoincharts.com/about/markets-api/](https://bitcoincharts.com/about/markets-api/), [https://bitcoinaverage.com/api](https://bitcoinaverage.com/api)
+[http://coinmarketcap.com/](http://coinmarketcap.com/) seemingly very good and complete, no official API but there's for instance http://coinmarketcap-nexuist.rhcloud.com/ which apparently crawls it (and others)
 
 ## Finance info
 
