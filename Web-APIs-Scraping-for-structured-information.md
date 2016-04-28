@@ -1,3 +1,6 @@
+# Current progress
+[Set of 30 feasible**ish** questions](https://docs.google.com/spreadsheets/d/1A2itCl8BJ_dc0Td3vzCVM_zmOb3b1K3NRqxiyPzaqi4/edit?usp=sharing) as assembled by Milan (can be written to)
+
 # The initial goal
 
 > "yeah i think so.  The markets we'd want are anything on the NYSE,
