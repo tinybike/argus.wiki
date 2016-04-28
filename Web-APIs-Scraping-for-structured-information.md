@@ -1,6 +1,6 @@
 # Current progress
-*[Set of 30 feasible**ish** questions](https://docs.google.com/spreadsheets/d/1A2itCl8BJ_dc0Td3vzCVM_zmOb3b1K3NRqxiyPzaqi4/edit?usp=sharing) (can be written to)
-*[Script for fetching high-lo stock values.](https://drive.google.com/open?id=0Bw4-7XSfgRVAdHNuWXBCZjh6MVE)
+* [Set of 30 feasible**ish** questions](https://docs.google.com/spreadsheets/d/1A2itCl8BJ_dc0Td3vzCVM_zmOb3b1K3NRqxiyPzaqi4/edit?usp=sharing) (can be written to)
+* [Script for fetching high-lo stock values.](https://drive.google.com/open?id=0Bw4-7XSfgRVAdHNuWXBCZjh6MVE)
 
 # The initial goal
 
