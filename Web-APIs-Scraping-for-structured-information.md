@@ -26,6 +26,9 @@
 >          - ex.: Will Chelsea defeat Manchester United on Feb 7 2016?
 >          - cricet: available from multiple apis, eg. http://www.cricapi.com/
 
+## Cryptocurrencies
+
+* LOT of Augur questions are this, and it seems like it should be very easy to do. [https://bitcoincharts.com/about/markets-api/](https://bitcoincharts.com/about/markets-api/), [https://bitcoinaverage.com/api](https://bitcoinaverage.com/api)
 
 ## Finance info
 
