@@ -1,8 +1,8 @@
 # Current progress
 * [Set of 30 feasible**ish** questions](https://docs.google.com/spreadsheets/d/1A2itCl8BJ_dc0Td3vzCVM_zmOb3b1K3NRqxiyPzaqi4/edit?usp=sharing) (can be written to)
-* stockq.py [Script for parsing a JSON question and returning a decision + justification](https://drive.google.com/open?id=0Bw4-7XSfgRVAeHpwZUl6dHVqcVk) (for now just Stocks, above/below value on date decision) (needs finanget.py and testq.py (start with "python3 stockq.py testq.json")
-* testq.json [A single JSON question](https://drive.google.com/open?id=0Bw4-7XSfgRVAbVVPckVmalFYTGc) for testing.
-* finanget.py [Script for fetching high-lo stock values.](https://drive.google.com/open?id=0Bw4-7XSfgRVAdHNuWXBCZjh6MVE)
+* [stockq.py](https://drive.google.com/open?id=0Bw4-7XSfgRVAeHpwZUl6dHVqcVk) Script for parsing a JSON question and returning a decision + justification (for now just Stocks, above/below value on date decision) (needs finanget.py and testq.py (start with "python3 stockq.py testq.json")
+* [testq.json](https://drive.google.com/open?id=0Bw4-7XSfgRVAbVVPckVmalFYTGc) A single JSON question for testing.
+* [finanget.py](https://drive.google.com/open?id=0Bw4-7XSfgRVAdHNuWXBCZjh6MVE) Script for fetching high-lo stock values.
 
 
 # The initial goal
