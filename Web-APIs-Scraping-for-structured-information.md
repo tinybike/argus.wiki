@@ -3,7 +3,8 @@
 * [stockq.py](https://drive.google.com/open?id=0Bw4-7XSfgRVAeHpwZUl6dHVqcVk) Script for parsing a JSON question and returning a decision + justification (for now just Stocks, above/below value on date decision) (needs finanget.py and testq.py (start with "python3 stockq.py testq.json"))
 * [testq.json](https://drive.google.com/open?id=0Bw4-7XSfgRVAbVVPckVmalFYTGc) A single JSON question for testing.
 * [finanget.py](https://drive.google.com/open?id=0Bw4-7XSfgRVAdHNuWXBCZjh6MVE) Script for fetching high-lo stock values.
-* [commodity_json.py] script for commodities values, input json, output json, in json as commodity can be par of Quandl code or just name of commodity. Should be treated on most of the inputs. Dependent on csv file attached below. 
+* [commodity_json.py](https://drive.google.com/file/d/0B1Ak96bbKGwwYzdLS1BxdGY2eW8/view?usp=sharing) script for commodities values, input json, output json, in json as commodity can be par of Quandl code or just name of commodity. Should be treated on most of the inputs. Dependent on csv file attached below. 
+* [commodities.csv](https://drive.google.com/file/d/0B1Ak96bbKGwwYVBqODNBZ3ktNzA/view?usp=sharing) file with list of all commodities which are accessible with Quandl
 
 
 # The initial goal
