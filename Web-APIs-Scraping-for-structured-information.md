@@ -40,6 +40,29 @@
 * LOT of Augur questions are this, and it seems like it should be very easy to do. [https://bitcoincharts.com/about/markets-api/](https://bitcoincharts.com/about/markets-api/), [https://bitcoinaverage.com/api](https://bitcoinaverage.com/api)
 [http://coinmarketcap.com/](http://coinmarketcap.com/) seemingly very good and complete, no official API but there's for instance http://coinmarketcap-nexuist.rhcloud.com/ which apparently crawls it (and others)
 
+### Průzkum
+
+* Požadavky
+1. free zdroj
+2. historie vývoje měny
+3. více krypto-měn
+4. povolení alespon 1 požadavku za minutu (prozatím)
+ + bonus by byl kdyby daná kryptoměna byla vyjádřena ve více papírových měnách
+
+* https://bitcoincharts.com/about/markets-api/ - povolení volaní jednou za 15 min, json vrací pouze Bitcoin a ještě omezené pouze na 30 dní zpět, na delší data vrací CSV soubor, navíc používá ve volání symboly, které by se museli překládat, nevím zda by uživatelé pod nimi znali. 
+
+* https://bitcoinaverage.com/api - pouze bitcoin, navíc JSON je opět jen pro CSV. Tedy jedině že by jsem si dané CSV stahoval a mazal, ale to by mohlo mít vliv už na rychlost skriptu.
+
+* http://coinmarketcap.com/ nemá veřejné API
+
+* http://coinmarketcap.northpole.ro/  - /all jsou jen dnes, /history prozatím jen měsíc zpět, ovšem hodlají ukládat a nechávat podle fora níže. Asi zatím nejlepší, více kryptoměn, free, nepíší omezení na query.
+ 
+forum: https://www.reddit.com/r/CryptoCurrency/comments/4e5396/coinmarketcap_json_api/
+
+* http://coinmarketcap-nexuist.rhcloud.com/  - pouze současný stav
+
+* prošel sem dalších 4 API ale nikde nenašel zatím žádné co by splnovalo vše (BlockChain, CryptocChain, BlockTrail, Poloniex API (jen 24 hod. zpět))
+
 ## Finance info
 
 * We can already fetch min-max history points of a given stock from http://ichart.finance.yahoo.com/
