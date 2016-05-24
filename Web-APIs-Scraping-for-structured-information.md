@@ -43,11 +43,11 @@
 ### Průzkum
 
 * Požadavky
-1. free zdroj
-2. historie vývoje měny
-3. více krypto-měn
-4. povolení alespon 1 požadavku za minutu (prozatím)
- + bonus by byl kdyby daná kryptoměna byla vyjádřena ve více papírových měnách
+  1. free zdroj
+  2. historie vývoje měny
+  3. více krypto-měn
+  4. povolení alespon 1 požadavku za minutu (prozatím)
+   + bonus by byl kdyby daná kryptoměna byla vyjádřena ve více papírových měnách
 
 * https://bitcoincharts.com/about/markets-api/ - povolení volaní jednou za 15 min, json vrací pouze Bitcoin a ještě omezené pouze na 30 dní zpět, na delší data vrací CSV soubor, navíc používá ve volání symboly, které by se museli překládat, nevím zda by uživatelé pod nimi znali. 
 
