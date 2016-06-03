@@ -102,6 +102,13 @@ The search for source of sports results APIs makes it seem like a better approac
 [http://www.oddsportal.com](http://www.oddsportal.com)
 Vast amounts of information but no apparent open API available, scraping necessary?
 
+## Weather
+* Wolfram alpha api - is not suitable, problems :
+ 1. free only for non-commercial, experiments. Otherwise the customer has to pay.
+ 2. The output is xml, but there is no tag for  temperature. So the only way how to do it would be to parse the text in textplain tag
+ 3. weird behaviour, sometime I haven't got same results if I make same request again. 
+
+
 ### Infeasible options
 * The often recommended **ESPN API** [closed down in 2014](http://espn.go.com/static/apis/devcenter/blog/read/publicretirement.html).
 * State of [Yahoo fantasy sports API](https://developer.yahoo.com/fantasysports/) is highly questionable. Still available but seemingly unsupported for years. Queries to api and attempts to traverse the forum sometimes fail with system errors. (( The distinction between real and "fantasy" data feels dangerously ambiguous. ))
